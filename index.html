@@ -78,15 +78,6 @@ nav .wrap{display:flex;align-items:center;gap:12px;padding:10px max(5vw,16px);ma
 .val span{font-size:14px;color:var(--soft);line-height:1.35;display:block}
 /* servicios */
 .svc{background:var(--tint)}
-
-.stories{background:var(--bg)}
-.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:34px}
-.video-card{overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 30px -16px rgba(0,0,0,.35)}
-.video-card video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#102a33}
-.video-copy{padding:18px 20px 22px}
-.video-copy h3{color:var(--ink)}
-.video-copy p{color:var(--soft);font-size:15.5px;margin-top:7px}
-
 .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px;margin-top:34px}
 .card{position:relative;border:0;padding:0;text-align:left;font:inherit;color:#fff;cursor:pointer;border-radius:22px;overflow:hidden;aspect-ratio:4/4.3;background:#0f4c5c;box-shadow:0 14px 30px -16px rgba(0,0,0,.5);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
 .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -184,7 +175,7 @@ footer small{display:block;margin-top:14px;opacity:.65;font-size:13px}
 
 <nav id="nav" aria-label="Principal"><div class="wrap">
 <a class="brand" href="#inicio"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 20 L20 6 L36 20 V36 H4Z" fill="#ffc23c"/><path d="M15 36 V26 h10 V36" fill="#ff6b3d"/><path d="M20 21 c-3-4-8-1-5 3 l5 4 l5-4 c3-4-2-7-5-3Z" fill="#0f4c5c"/></svg>JIRETH</a>
-<div class="links"><a href="#quienes">Quiénes somos</a><a href="#videos">Videos</a><a href="#servicios">Servicios</a><a href="#mision">Misión</a><a class="cta" href="#participa">Ayúdanos</a></div>
+<div class="links"><a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#mision">Misión</a><a class="cta" href="#participa">Ayúdanos</a></div>
 </div></nav>
 
 <header class="hero" id="inicio">
@@ -211,16 +202,6 @@ footer small{display:block;margin-top:14px;opacity:.65;font-size:13px}
 <h2 class="rv">Más que ayuda: esperanza y un nuevo comienzo</h2>
 <p class="lead rv">Quien llega a JIRETH no solo busca resolver un problema. Busca esperanza, confianza, orientación y una oportunidad para salir adelante. Eso es lo que encontrarás:</p>
 <div class="vals" id="vals"></div>
-</div>
-</div></section>
-
-<section class="band stories" id="videos"><div class="wrap">
-<h2 class="rv">Mensajes de esperanza</h2>
-<p class="lead rv">Unas palabras de apoyo, nuevos comienzos y una mano amiga para quienes más lo necesitan.</p>
-<div class="video-grid">
-<article class="video-card rv"><video controls playsinline preload="metadata" poster="assets/no-estas-solo.jpg" aria-label="Video: No estás solo"><source src="assets/no-estas-solo.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><div class="video-copy"><h3>No estás solo</h3><p>JIRETH te acompaña con esperanza y apoyo.</p></div></article>
-<article class="video-card rv"><video controls playsinline preload="metadata" poster="assets/nuevo-comienzo.jpg" aria-label="Video: Un nuevo comienzo"><source src="assets/nuevo-comienzo.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><div class="video-copy"><h3>Un nuevo comienzo</h3><p>Cada paso puede abrir una oportunidad.</p></div></article>
-<article class="video-card rv"><video controls playsinline preload="metadata" poster="assets/mano-amiga.jpg" aria-label="Video: Una mano amiga"><source src="assets/mano-amiga.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><div class="video-copy"><h3>Una mano amiga</h3><p>Estamos aquí para escuchar y caminar contigo.</p></div></article>
 </div>
 </div></section>
 
